@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Tiana Ren 👋</h1>
+<h1 align="center">Hi, I'm Gaotian, you can call me Tiana </h1>
 
 <p align="center">
   <b>Bioinformatics Graduate · UWA Perth</b><br>
@@ -30,7 +30,7 @@ I'm a bioinformatics graduate from the **University of Western Australia** with 
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux%20%2F%20Shell-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
 
 **Bioinformatics**
 
@@ -47,21 +47,21 @@ I'm a bioinformatics graduate from the **University of Western Australia** with 
 
 ## Featured Projects
 
-### 🌱 [Soybean GWAS — Protein & Oil Traits](https://github.com/Tiana24-gif/soybean-gwas)
+###  [Soybean GWAS — Protein & Oil Traits](https://github.com/Tiana24-gif/soybean-gwas)
 Genome-wide association study identifying SNPs linked to protein and oil content in soybean.
 - SNP quality control and filtering with **PLINK**
 - Mixed-model association analysis with **GEMMA**
 - Population structure (PCA) and **Manhattan / QQ plots** in R
 - Reproducible analysis via **R Markdown**
 
-### 🔬 [Paediatric Leukemia RNA-seq Analysis](https://github.com/Tiana24-gif/leukemia-rnaseq)
+###  [Paediatric Leukemia RNA-seq Analysis](https://github.com/Tiana24-gif/leukemia-rnaseq)
 Transcriptomic analysis of 674 B-ALL and T-ALL patient samples from St Jude Cloud.
 - Data QC, normalisation, and filtering with **edgeR / DESeq2**
 - Unsupervised clustering with **ConsensusClusterPlus**
 - Dimensionality reduction with **UMAP**
 - Differential expression and pathway analysis
 
-### 🍇 [Grapevine Invertase Gene Family — Phylogenomics](https://github.com/Tiana24-gif/grapevine-invertase-phylogenomics)
+###  [Grapevine Invertase Gene Family — Phylogenomics](https://github.com/Tiana24-gif/grapevine-invertase-phylogenomics)
 Evolutionary analysis of 31 invertase homologues across grapevine, *Arabidopsis*, and poplar.
 - Homologue identification via **BLASTP / tblastn**
 - Multiple sequence alignment: **MAFFT → Gblocks**
