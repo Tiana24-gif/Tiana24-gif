@@ -55,7 +55,7 @@ Genome-wide association study identifying SNPs linked to protein and oil content
 - Reproducible analysis via **R Markdown**
 
 ###  [Paediatric Leukemia RNA-seq Analysis](https://github.com/Tiana24-gif/leukemia-rnaseq)
-Transcriptomic analysis of 674 B-ALL and T-ALL patient samples from St Jude Cloud.
+Article replicate
 - Data QC, normalisation, and filtering with **edgeR / DESeq2**
 - Unsupervised clustering with **ConsensusClusterPlus**
 - Dimensionality reduction with **UMAP**
